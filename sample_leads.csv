@@ -1,0 +1,201 @@
+name,email,phone,source,budgetInr,location,propertyType,inquiryDate,message,status
+Linda Miller 1,lead1@example.com,+919992037075,Walk-in,19884237,Delhi,Studio Apartment,2026-04-20T14:01:42.671Z,Please call me in the evening.,NEW
+Sarah Davis 2,lead2@example.com,+919958444825,Instagram,23862148,Noida,Row House,2026-05-08T14:01:42.681Z,Want to know about home loan options.,NEW
+Yash Wardhan 3,lead3@example.com,+919977708216,Instagram,,Bangalore,3 BHK Apartment,2026-05-16T14:01:42.681Z,,CONTACTED
+Gaurav Mehta 4,lead4@example.com,+919972337000,Unknown,15538984,Hyderabad,Studio Apartment,2026-04-01T14:01:42.681Z,Send project brochure and pricing details.,NEW
+Rahul Nair 5,lead5@example.com,+919927977422,Google,15790546,Bangalore,1 BHK Apartment,2026-05-09T14:01:42.681Z,Send project brochure and pricing details.,NEW
+Deepika Rao 6,lead6@example.com,+919999506093,Unknown,10508071,Bangalore,Row House,2026-04-24T14:01:42.681Z,Want to know about home loan options.,NEW
+Aarav Sharma 7,lead7@example.com,+919943259134,Google,2146360,Gurugram,Luxury Villa,2026-04-20T14:01:42.681Z,Want to know about home loan options.,NEW
+Sneha Kapoor 8,lead8@example.com,+919929565235,Google,10577782,Noida,Row House,2026-04-22T14:01:42.681Z,Send project brochure and pricing details.,NEW
+Pooja Reddy 9,lead9@example.com,+919950170790,Facebook,,Delhi,Luxury Villa,2026-04-15T14:01:42.681Z,,CONTACTED
+Zoya Khan 10,lead10@example.com,+919945594436,LinkedIn,10528790,Ahmedabad,Penthouse,2026-03-16T14:01:42.681Z,Interested in amenities like swimming pool and gym.,QUALIFIED
+Deepika Rao 11,lead11@example.com,+919927370339,Other,8609693,Bangalore,Studio Apartment,2026-04-21T14:01:42.681Z,Interested in a 2 BHK near metro station.,QUALIFIED
+Rohan Das 12,lead12@example.com,+919991875474,LinkedIn,27124589,Chennai,2 BHK Apartment,2026-04-24T14:01:42.681Z,Is it close to IT parks?,NEW
+Michael Smith 13,lead13@example.com,+919947302699,Instagram,8628166,Gurugram,Studio Apartment,2026-04-26T14:01:42.681Z,,CONTACTED
+Robert Jones 14,lead14@example.com,+919955358537,Referral,13655149,Bangalore,4 BHK Apartment,2026-06-01T14:01:42.681Z,Want to know about home loan options.,NEW
+Gaurav Mehta 15,lead15@example.com,+919972378170,Unknown,13289233,Bangalore,Luxury Villa,2026-03-14T14:01:42.681Z,Send project brochure and pricing details.,CONTACTED
+David Brown 16,lead16@example.com,+919919248427,Walk-in,9718664,Gurugram,Penthouse,2026-06-11T14:01:42.681Z,Interested in a 2 BHK near metro station.,NEW
+Ananya Iyer 17,lead17@example.com,+919934326981,Instagram,2689554,Gurugram,Luxury Villa,2026-06-05T14:01:42.681Z,,NEW
+Robert Jones 18,lead18@example.com,+919991497541,Instagram,19029568,Chennai,1 BHK Apartment,2026-04-08T14:01:42.681Z,Interested in a 2 BHK near metro station.,CONTACTED
+Neha Deshmukh 19,lead19@example.com,+919941976088,YouTube,,Bangalore,Row House,2026-05-20T14:01:42.681Z,Is it close to IT parks?,NEW
+David Brown 20,lead20@example.com,+919986386010,Referral,4785247,Mumbai,3 BHK Apartment,2026-03-14T14:01:42.681Z,Is it close to IT parks?,NEW
+Siddharth Sen 21,lead21@example.com,+919915147981,YouTube,,Chennai,Studio Apartment,2026-04-25T14:01:42.681Z,Looking for investment options with high ROI.,NEW
+Linda Miller 22,lead22@example.com,+919998388866,LinkedIn,13773155,Noida,Row House,2026-04-21T14:01:42.681Z,Interested in a 2 BHK near metro station.,NEW
+Aarav Sharma 23,lead23@example.com,+919965926403,Walk-in,5232620,Delhi,2 BHK Apartment,2026-06-10T14:01:42.681Z,Please call me in the evening.,QUALIFIED
+Pooja Reddy 24,lead24@example.com,+919918473824,Walk-in,38083697,Hyderabad,4 BHK Apartment,2026-05-22T14:01:42.681Z,Looking for investment options with high ROI.,NEW
+David Brown 25,lead25@example.com,+919993185379,YouTube,1518407,Ahmedabad,1 BHK Apartment,2026-04-06T14:01:42.681Z,Is it close to IT parks?,CONTACTED
+Robert Jones 26,lead26@example.com,+919923402090,Referral,1917674,Chennai,1 BHK Apartment,2026-05-03T14:01:42.681Z,Interested in a 2 BHK near metro station.,CONTACTED
+James Wilson 27,lead27@example.com,+919919295192,Instagram,14592359,Kolkata,Plot of Land,2026-03-31T14:01:42.681Z,Send project brochure and pricing details.,NEW
+Sarah Davis 28,lead28@example.com,+919994762827,YouTube,4069878,Hyderabad,Plot of Land,2026-03-29T14:01:42.681Z,Interested in a 2 BHK near metro station.,NEW
+Sarah Davis 29,lead29@example.com,+919964547323,Walk-in,12459673,Ahmedabad,Luxury Villa,2026-04-29T14:01:42.681Z,,NEW
+Zoya Khan 30,lead30@example.com,+919948160108,YouTube,25133949,Gurugram,Penthouse,2026-06-10T14:01:42.681Z,,CONTACTED
+Michael Smith 31,lead31@example.com,+919948397986,YouTube,7649416,Chennai,Plot of Land,2026-05-31T14:01:42.681Z,Interested in a 2 BHK near metro station.,QUALIFIED
+Amit Verma 32,lead32@example.com,+919981038178,YouTube,17273781,Kolkata,Row House,2026-03-31T14:01:42.681Z,,NEW
+Jessica Taylor 33,lead33@example.com,+919965651064,Referral,,Gurugram,Studio Apartment,2026-05-18T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Sneha Kapoor 34,lead34@example.com,+919939837694,Google,10652573,Chennai,2 BHK Apartment,2026-06-04T14:01:42.681Z,Please call me in the evening.,QUALIFIED
+Jessica Taylor 35,lead35@example.com,+919985524159,Walk-in,11900703,Pune,Luxury Villa,2026-04-30T14:01:42.681Z,,NEW
+Rohan Das 36,lead36@example.com,+919948911839,Other,5797327,Kolkata,3 BHK Apartment,2026-03-16T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Jessica Taylor 37,lead37@example.com,+919921965316,Instagram,15714188,Pune,2 BHK Apartment,2026-05-02T14:01:42.681Z,Is it close to IT parks?,CONTACTED
+Ananya Iyer 38,lead38@example.com,+919980533717,LinkedIn,8570314,Ahmedabad,Penthouse,2026-04-14T14:01:42.681Z,,NEW
+Deepika Rao 39,lead39@example.com,+919980295907,Instagram,8390488,Delhi,3 BHK Apartment,2026-04-09T14:01:42.681Z,Want to know about home loan options.,NEW
+Siddharth Sen 40,lead40@example.com,+919924107150,Google,3296813,Pune,Penthouse,2026-05-08T14:01:42.681Z,Interested in a 2 BHK near metro station.,NEW
+Siddharth Sen 41,lead41@example.com,+919990953789,Facebook,3165125,Noida,Plot of Land,2026-05-14T14:01:42.681Z,Is it close to IT parks?,NEW
+Emily Johnson 42,lead42@example.com,+919926091500,Instagram,,Ahmedabad,Row House,2026-05-12T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Emily Johnson 43,lead43@example.com,+919973650049,Facebook,invalid_budget,Kolkata,Penthouse,2026-05-25T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Rahul Nair 44,lead44@example.com,+919966969169,Instagram,10285787,Ahmedabad,2 BHK Apartment,2026-04-25T14:01:42.681Z,Looking for investment options with high ROI.,NEW
+Sneha Kapoor 45,lead45@example.com,+919966219020,Instagram,18006997,Gurugram,1 BHK Apartment,2026-04-14T14:01:42.681Z,Is it close to IT parks?,NEW
+Zoya Khan 46,lead46@example.com,+919919363002,Instagram,18104562,Chennai,Studio Apartment,2026-05-18T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Sarah Davis 47,lead47@example.com,+919953053498,LinkedIn,10926845,Ahmedabad,Luxury Villa,2026-05-23T14:01:42.681Z,Looking for investment options with high ROI.,NEW
+Aditya Patel 48,lead48@example.com,+919912259077,Unknown,13176739,Mumbai,3 BHK Apartment,2026-04-19T14:01:42.681Z,Send project brochure and pricing details.,NEW
+Yash Wardhan 49,lead49@example.com,+919959566788,LinkedIn,2129916,Gurugram,4 BHK Apartment,2026-04-28T14:01:42.681Z,Want to know about home loan options.,NEW
+James Wilson 50,lead50@example.com,+919941664644,Google,11954610,Delhi,4 BHK Apartment,2026-04-28T14:01:42.681Z,,NEW
+Rohan Das 51,lead51@example.com,+919981996955,YouTube,4488080,Pune,Penthouse,2026-04-16T14:01:42.681Z,Looking for investment options with high ROI.,NEW
+David Brown 52,lead52@example.com,+919991176297,LinkedIn,36756979,Kolkata,Row House,2026-04-08T14:01:42.681Z,Want to know about home loan options.,NEW
+Ishaan Gupta 53,lead53@example.com,+919970732978,YouTube,15608802,Noida,2 BHK Apartment,2026-05-17T14:01:42.681Z,Interested in a 2 BHK near metro station.,QUALIFIED
+James Wilson 54,lead54@example.com,+919952628287,Unknown,2703392,Delhi,4 BHK Apartment,2026-05-24T14:01:42.681Z,Want to know about home loan options.,NEW
+Rohan Das 55,lead55@example.com,+919920218832,Unknown,5912120,Kolkata,Row House,2026-05-30T14:01:42.681Z,Looking for a ready-to-move-in villa.,NEW
+Karan Johar 56,lead56@example.com,+919942384092,Google,12806085,Noida,2 BHK Apartment,2026-05-22T14:01:42.681Z,Want to know about home loan options.,CONTACTED
+Rahul Nair 57,lead57@example.com,+919958895829,YouTube,10466146,Bangalore,Studio Apartment,2026-04-02T14:01:42.681Z,Looking for a ready-to-move-in villa.,CONTACTED
+Siddharth Sen 58,lead58@example.com,+919987091976,Other,4695991,Kolkata,2 BHK Apartment,2026-04-16T14:01:42.681Z,,NEW
+Emily Johnson 59,lead59@example.com,+919940823641,Unknown,29864707,Delhi,Row House,2026-04-01T14:01:42.681Z,Is it close to IT parks?,NEW
+Sarah Davis 60,lead60@example.com,+919914492757,Google,17047736,Noida,3 BHK Apartment,2026-03-22T14:01:42.681Z,Looking for investment options with high ROI.,QUALIFIED
+Sneha Kapoor 61,lead61@example.com,+919962311667,Referral,16340411,Delhi,Penthouse,2026-06-02T14:01:42.682Z,Looking for a ready-to-move-in villa.,CONTACTED
+Devendra Singh 62,lead62@example.com,+919983909115,Instagram,invalid_budget,Gurugram,4 BHK Apartment,2026-05-09T14:01:42.682Z,Please call me in the evening.,NEW
+Rohan Das 63,lead63@example.com,+919981237699,Google,26738814,Chennai,Luxury Villa,2026-04-15T14:01:42.682Z,,NEW
+Linda Miller 64,lead64@example.com,+919935961632,LinkedIn,1245122,Gurugram,Studio Apartment,2026-04-09T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Yash Wardhan 65,lead65@example.com,+919970984671,Facebook,,Mumbai,Row House,2026-05-08T14:01:42.682Z,,QUALIFIED
+Aditya Patel 66,lead66@example.com,+919972094620,Referral,9077213,Bangalore,Penthouse,2026-05-01T14:01:42.682Z,Send project brochure and pricing details.,NEW
+David Brown 67,lead67@example.com,+919982461921,Referral,28683905,Mumbai,Row House,2026-04-15T14:01:42.682Z,Want to know about home loan options.,NEW
+Aarav Sharma 68,lead68@example.com,+919993532725,Referral,13607485,Bangalore,3 BHK Apartment,2026-03-23T14:01:42.682Z,,QUALIFIED
+Siddharth Sen 69,lead69@example.com,+919911923133,Google,,Mumbai,Plot of Land,2026-04-04T14:01:42.682Z,,QUALIFIED
+Gaurav Mehta 70,lead70@example.com,+919985112102,Walk-in,5695803,Kolkata,3 BHK Apartment,2026-06-04T14:01:42.682Z,Want to know about home loan options.,CONTACTED
+Ishaan Gupta 71,lead71@example.com,+919988222203,Other,,Gurugram,4 BHK Apartment,2026-04-14T14:01:42.682Z,Please call me in the evening.,QUALIFIED
+Gaurav Mehta 72,lead72@example.com,+919948460440,Facebook,19179982,Gurugram,2 BHK Apartment,2026-04-04T14:01:42.682Z,,NEW
+James Wilson 73,lead73@example.com,+919976936387,Referral,15361923,Pune,1 BHK Apartment,2026-04-14T14:01:42.682Z,,NEW
+Rahul Nair 74,lead74@example.com,+919982059477,Instagram,11294607,Mumbai,Luxury Villa,2026-04-01T14:01:42.682Z,,CONTACTED
+Neha Deshmukh 75,lead75@example.com,+919923943777,Google,13202688,Delhi,Studio Apartment,2026-05-04T14:01:42.682Z,Interested in amenities like swimming pool and gym.,CONTACTED
+Jessica Taylor 76,lead76@example.com,+919945743384,Walk-in,5254213,Pune,4 BHK Apartment,2026-05-14T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Aditya Patel 77,lead77@example.com,+919964408166,Instagram,15713832,Hyderabad,2 BHK Apartment,2026-04-19T14:01:42.682Z,Want to know about home loan options.,NEW
+Karan Johar 78,lead78@example.com,+919972416618,Unknown,1838805,Bangalore,2 BHK Apartment,2026-05-25T14:01:42.682Z,Looking for a ready-to-move-in villa.,CONTACTED
+Ishaan Gupta 79,lead79@example.com,+919956492474,Unknown,23734956,Gurugram,Luxury Villa,2026-04-26T14:01:42.682Z,Is it close to IT parks?,NEW
+Devendra Singh 80,lead80@example.com,+919960788810,LinkedIn,7192400,Mumbai,Plot of Land,2026-04-16T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Gaurav Mehta 81,lead81@example.com,+919953918751,Google,,Delhi,2 BHK Apartment,2026-04-22T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Siddharth Sen 82,lead82@example.com,+919914642979,Walk-in,2071691,Chennai,Row House,2026-04-29T14:01:42.682Z,,NEW
+Sarah Davis 83,lead83@example.com,+919930775800,Walk-in,17307672,Mumbai,Penthouse,2026-04-22T14:01:42.682Z,Interested in amenities like swimming pool and gym.,QUALIFIED
+Rahul Nair 84,lead84@example.com,+919938093637,Facebook,2808924,Delhi,Luxury Villa,2026-05-25T14:01:42.682Z,,NEW
+Rohan Das 85,lead85@example.com,+919921847186,YouTube,,Bangalore,3 BHK Apartment,2026-04-23T14:01:42.682Z,Is it close to IT parks?,CONTACTED
+Linda Miller 86,lead86@example.com,+919944039783,Google,9539551,Noida,Penthouse,2026-04-11T14:01:42.682Z,Is it close to IT parks?,NEW
+David Brown 87,lead87@example.com,+919974960177,Google,,Chennai,Studio Apartment,2026-04-26T14:01:42.682Z,Interested in amenities like swimming pool and gym.,QUALIFIED
+Rahul Nair 88,lead88@example.com,+919912680007,Walk-in,31095242,Delhi,Luxury Villa,2026-05-29T14:01:42.682Z,Looking for investment options with high ROI.,CONTACTED
+Michael Smith 89,lead89@example.com,+919965137455,Referral,15678980,Chennai,Row House,2026-05-16T14:01:42.682Z,Send project brochure and pricing details.,CONTACTED
+Linda Miller 90,lead90@example.com,+919926184092,YouTube,3015908,Chennai,2 BHK Apartment,2026-03-17T14:01:42.682Z,Send project brochure and pricing details.,NEW
+David Brown 91,lead91@example.com,+919963828448,Referral,3979231,Hyderabad,Row House,2026-03-26T14:01:42.682Z,Is it close to IT parks?,CONTACTED
+Yash Wardhan 92,lead92@example.com,+919963732618,Walk-in,13035647,Pune,Plot of Land,2026-03-26T14:01:42.682Z,Is it close to IT parks?,NEW
+Emily Johnson 93,lead93@example.com,+919984681257,LinkedIn,2162678,Noida,Studio Apartment,2026-05-13T14:01:42.682Z,Send project brochure and pricing details.,QUALIFIED
+Rohan Das 94,lead94@example.com,+919941331140,Google,4866990,Bangalore,Luxury Villa,2026-04-06T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Zoya Khan 95,lead95@example.com,+919973194614,LinkedIn,20521929,Chennai,Studio Apartment,2026-04-04T14:01:42.682Z,Want to know about home loan options.,NEW
+Pooja Reddy 96,lead96@example.com,+919951650364,Other,,Ahmedabad,Studio Apartment,2026-06-08T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Michael Smith 97,lead97@example.com,+919981130851,Google,13269161,Mumbai,Luxury Villa,2026-05-16T14:01:42.682Z,Please call me in the evening.,CONTACTED
+Rohan Das 98,lead98@example.com,+919940233092,Unknown,invalid_budget,Chennai,3 BHK Apartment,2026-05-27T14:01:42.682Z,,QUALIFIED
+Amit Verma 99,lead99@example.com,+919983074588,Facebook,10490897,Mumbai,Penthouse,2026-05-17T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Ananya Iyer 100,lead100@example.com,+919925380232,Other,4061811,Mumbai,Studio Apartment,2026-05-16T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Zoya Khan 101,lead101@example.com,+919952226140,Facebook,invalid_budget,Ahmedabad,Luxury Villa,2026-04-07T14:01:42.682Z,Please call me in the evening.,NEW
+Jessica Taylor 102,lead102@example.com,+919925386670,Other,3007700,Mumbai,4 BHK Apartment,2026-04-26T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Sarah Davis 103,lead103@example.com,+919967629280,Referral,13066162,Mumbai,Luxury Villa,2026-04-06T14:01:42.682Z,Interested in a 2 BHK near metro station.,QUALIFIED
+Sarah Davis 104,lead104@example.com,+919917495212,Google,,Chennai,Studio Apartment,2026-04-24T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Vikram Joshi 105,lead105@example.com,+919957699881,YouTube,9698283,Gurugram,Penthouse,2026-03-16T14:01:42.682Z,,QUALIFIED
+Yash Wardhan 106,lead106@example.com,+919944143505,Referral,8977744,Pune,1 BHK Apartment,2026-03-26T14:01:42.682Z,Is it close to IT parks?,QUALIFIED
+Michael Smith 107,lead107@example.com,+919977145492,Google,13926054,Bangalore,Plot of Land,2026-03-19T14:01:42.682Z,Is it close to IT parks?,NEW
+Sneha Kapoor 108,lead108@example.com,+919982194116,Referral,22947010,Pune,Luxury Villa,2026-05-14T14:01:42.682Z,Please call me in the evening.,NEW
+James Wilson 109,lead109@example.com,+919992695279,Referral,1550060,Ahmedabad,3 BHK Apartment,2026-04-09T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Yash Wardhan 110,lead110@example.com,+919914912954,Instagram,5864948,Bangalore,1 BHK Apartment,2026-05-21T14:01:42.682Z,Want to know about home loan options.,QUALIFIED
+Jessica Taylor 111,lead111@example.com,+919957195716,Referral,31136165,Bangalore,3 BHK Apartment,2026-04-30T14:01:42.682Z,Is it close to IT parks?,NEW
+Aarav Sharma 112,lead112@example.com,+919965087691,LinkedIn,,Ahmedabad,3 BHK Apartment,2026-05-13T14:01:42.682Z,Please call me in the evening.,CONTACTED
+Deepika Rao 113,lead113@example.com,+919932035840,Google,13724011,Noida,3 BHK Apartment,2026-06-05T14:01:42.682Z,,NEW
+Ishaan Gupta 114,lead114@example.com,+919922506389,Walk-in,1625575,Hyderabad,Luxury Villa,2026-04-12T14:01:42.682Z,Please call me in the evening.,NEW
+Pooja Reddy 115,lead115@example.com,+919982543495,Walk-in,invalid_budget,Gurugram,Luxury Villa,2026-06-05T14:01:42.682Z,Want to know about home loan options.,QUALIFIED
+Karan Johar 116,lead116@example.com,+919941838656,Walk-in,17222820,Pune,Luxury Villa,2026-04-03T14:01:42.682Z,Is it close to IT parks?,NEW
+Pooja Reddy 117,lead117@example.com,+919951319068,Referral,,Pune,4 BHK Apartment,2026-04-15T14:01:42.682Z,Looking for a ready-to-move-in villa.,QUALIFIED
+Vikram Joshi 118,lead118@example.com,+919957230694,Instagram,8852386,Bangalore,2 BHK Apartment,2026-06-01T14:01:42.682Z,Is it close to IT parks?,NEW
+Yash Wardhan 119,lead119@example.com,+919932005278,Unknown,13650260,Hyderabad,2 BHK Apartment,2026-05-21T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Aarav Sharma 120,lead120@example.com,+919987432750,Unknown,13534449,Kolkata,Studio Apartment,2026-06-06T14:01:42.682Z,Please call me in the evening.,NEW
+Ishaan Gupta 121,lead121@example.com,+919965634707,Instagram,2016949,Gurugram,Penthouse,2026-05-25T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Pooja Reddy 122,lead122@example.com,+919913141201,YouTube,3568323,Delhi,Plot of Land,2026-05-20T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Siddharth Sen 123,lead123@example.com,+919928258640,Facebook,,Noida,Studio Apartment,2026-05-11T14:01:42.682Z,Interested in a 2 BHK near metro station.,QUALIFIED
+Robert Jones 124,lead124@example.com,+919920829916,Instagram,18105295,Mumbai,Luxury Villa,2026-05-27T14:01:42.682Z,Want to know about home loan options.,NEW
+Vikram Joshi 125,lead125@example.com,+919976046987,Walk-in,33181560,Ahmedabad,Penthouse,2026-04-07T14:01:42.682Z,Send project brochure and pricing details.,CONTACTED
+Neha Deshmukh 126,lead126@example.com,+919961828956,YouTube,1921650,Gurugram,Studio Apartment,2026-05-23T14:01:42.682Z,Is it close to IT parks?,NEW
+Ananya Iyer 127,lead127@example.com,+919910707508,Google,12511896,Kolkata,Studio Apartment,2026-04-15T14:01:42.682Z,,NEW
+Devendra Singh 128,lead128@example.com,+919983798476,LinkedIn,10473787,Hyderabad,Studio Apartment,2026-04-05T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Emily Johnson 129,lead129@example.com,+919963692173,YouTube,18885576,Delhi,1 BHK Apartment,2026-06-11T14:01:42.682Z,Is it close to IT parks?,NEW
+Gaurav Mehta 130,lead130@example.com,+919988451007,Facebook,,Hyderabad,4 BHK Apartment,2026-03-23T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Linda Miller 131,lead131@example.com,+919958631595,Google,28595108,Hyderabad,4 BHK Apartment,2026-05-13T14:01:42.682Z,Please call me in the evening.,NEW
+Ishaan Gupta 132,lead132@example.com,+919927280208,Unknown,invalid_budget,Bangalore,Studio Apartment,2026-04-07T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Sneha Kapoor 133,lead133@example.com,+919981811385,Unknown,5748587,Mumbai,2 BHK Apartment,2026-05-23T14:01:42.682Z,Interested in amenities like swimming pool and gym.,CONTACTED
+Ishaan Gupta 134,lead134@example.com,+919958820624,LinkedIn,3470359,Hyderabad,Plot of Land,2026-04-21T14:01:42.682Z,,NEW
+Rahul Nair 135,lead135@example.com,+919996710706,Instagram,19685995,Chennai,Studio Apartment,2026-04-01T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Jessica Taylor 136,lead136@example.com,+919982425829,Referral,9395516,Mumbai,Studio Apartment,2026-05-21T14:01:42.682Z,,NEW
+David Brown 137,lead137@example.com,+919980675277,YouTube,28635669,Pune,Studio Apartment,2026-04-01T14:01:42.682Z,Want to know about home loan options.,NEW
+Sneha Kapoor 138,lead138@example.com,+919913364862,Other,14978569,Kolkata,2 BHK Apartment,2026-03-16T14:01:42.682Z,Looking for a ready-to-move-in villa.,QUALIFIED
+Ishaan Gupta 139,lead139@example.com,+919978303101,Instagram,11173364,Hyderabad,Penthouse,2026-05-07T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Ananya Iyer 140,lead140@example.com,+919950883517,YouTube,10804378,Hyderabad,Plot of Land,2026-03-31T14:01:42.682Z,Is it close to IT parks?,NEW
+James Wilson 141,lead141@example.com,+919917341338,Facebook,12639099,Gurugram,3 BHK Apartment,2026-04-15T14:01:42.682Z,Looking for investment options with high ROI.,QUALIFIED
+Neha Deshmukh 142,lead142@example.com,+919939000074,Walk-in,11406987,Delhi,Penthouse,2026-04-07T14:01:42.682Z,Want to know about home loan options.,NEW
+James Wilson 143,lead143@example.com,+919952796421,Walk-in,invalid_budget,Mumbai,Penthouse,2026-06-07T14:01:42.682Z,Want to know about home loan options.,NEW
+Ishaan Gupta 144,lead144@example.com,+919946029198,YouTube,11480793,Bangalore,Row House,2026-03-29T14:01:42.682Z,Please call me in the evening.,CONTACTED
+Sarah Davis 145,lead145@example.com,+919947782538,Facebook,30832846,Mumbai,4 BHK Apartment,2026-04-03T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Vikram Joshi 146,lead146@example.com,+919943235752,Other,,Hyderabad,Row House,2026-05-10T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Zoya Khan 147,lead147@example.com,+919975769503,Referral,12519252,Noida,Plot of Land,2026-03-21T14:01:42.682Z,,NEW
+Siddharth Sen 148,lead148@example.com,+919992606350,Other,,Kolkata,Luxury Villa,2026-06-05T14:01:42.682Z,Please call me in the evening.,NEW
+Deepika Rao 149,lead149@example.com,+919918980204,Facebook,2569888,Delhi,2 BHK Apartment,2026-04-22T14:01:42.682Z,Please call me in the evening.,NEW
+Yash Wardhan 150,lead150@example.com,+919960261231,Other,18175033,Hyderabad,3 BHK Apartment,2026-05-27T14:01:42.682Z,Interested in amenities like swimming pool and gym.,CONTACTED
+Rahul Nair 151,lead151@example.com,+919970830457,Other,8170037,Hyderabad,3 BHK Apartment,2026-05-16T14:01:42.682Z,Send project brochure and pricing details.,QUALIFIED
+Zoya Khan 152,lead152@example.com,+919913141757,Unknown,10079869,Gurugram,Plot of Land,2026-04-29T14:01:42.682Z,Want to know about home loan options.,NEW
+Sarah Davis 153,lead153@example.com,+919984241649,Google,4527000,Chennai,Row House,2026-06-11T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Vikram Joshi 154,lead154@example.com,+919935064831,Google,14278086,Delhi,Row House,2026-03-15T14:01:42.682Z,Please call me in the evening.,QUALIFIED
+Pooja Reddy 155,lead155@example.com,+919929891771,Referral,35320542,Pune,Row House,2026-05-14T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Emily Johnson 156,lead156@example.com,+919972577815,Facebook,invalid_budget,Gurugram,Studio Apartment,2026-06-07T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Neha Deshmukh 157,lead157@example.com,+919954639922,Unknown,9716645,Kolkata,3 BHK Apartment,2026-06-09T14:01:42.682Z,Looking for a ready-to-move-in villa.,CONTACTED
+Gaurav Mehta 158,lead158@example.com,+919964136632,YouTube,,Kolkata,Row House,2026-05-11T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Rohan Das 159,lead159@example.com,+919923996407,Referral,13319141,Pune,Studio Apartment,2026-05-14T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Karan Johar 160,lead160@example.com,+919941871749,YouTube,3124982,Pune,Plot of Land,2026-05-28T14:01:42.682Z,Interested in a 2 BHK near metro station.,CONTACTED
+Ishaan Gupta 161,lead161@example.com,+919947285013,Unknown,17769826,Mumbai,2 BHK Apartment,2026-05-30T14:01:42.682Z,,NEW
+Vikram Joshi 162,lead162@example.com,+919912181330,LinkedIn,17779582,Kolkata,Plot of Land,2026-04-22T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Pooja Reddy 163,lead163@example.com,+919917365800,LinkedIn,,Hyderabad,4 BHK Apartment,2026-05-30T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Zoya Khan 164,lead164@example.com,+919969044980,Other,4582527,Kolkata,Row House,2026-04-15T14:01:42.682Z,,CONTACTED
+Emily Johnson 165,lead165@example.com,+919951740127,YouTube,4624197,Hyderabad,Luxury Villa,2026-06-01T14:01:42.682Z,,NEW
+Zoya Khan 166,lead166@example.com,+919925940282,Facebook,19429863,Hyderabad,Row House,2026-05-22T14:01:42.682Z,,CONTACTED
+Michael Smith 167,lead167@example.com,+919979368471,YouTube,18432768,Noida,Penthouse,2026-04-10T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Aarav Sharma 168,lead168@example.com,+919927910672,Walk-in,,Pune,Studio Apartment,2026-04-29T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Siddharth Sen 169,lead169@example.com,+919955733316,Other,17427649,Gurugram,4 BHK Apartment,2026-05-01T14:01:42.682Z,Please call me in the evening.,NEW
+Amit Verma 170,lead170@example.com,+919954844973,Other,34392638,Pune,Luxury Villa,2026-04-12T14:01:42.682Z,Is it close to IT parks?,CONTACTED
+Deepika Rao 171,lead171@example.com,+919924506416,Other,6191921,Pune,Luxury Villa,2026-06-03T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Aarav Sharma 172,lead172@example.com,+919977321182,LinkedIn,1489446,Bangalore,Row House,2026-03-19T14:01:42.682Z,Is it close to IT parks?,NEW
+Neha Deshmukh 173,lead173@example.com,+919977529660,Google,7280428,Bangalore,2 BHK Apartment,2026-05-09T14:01:42.682Z,Interested in a 2 BHK near metro station.,NEW
+Emily Johnson 174,lead174@example.com,+919976837292,Walk-in,1551429,Bangalore,Penthouse,2026-05-15T14:01:42.682Z,,NEW
+Jessica Taylor 175,lead175@example.com,+919926013978,Google,17030869,Mumbai,Penthouse,2026-04-05T14:01:42.682Z,,NEW
+Pooja Reddy 176,lead176@example.com,+919956792921,Referral,3539772,Delhi,Plot of Land,2026-04-16T14:01:42.682Z,Is it close to IT parks?,NEW
+Deepika Rao 177,lead177@example.com,+919952343148,LinkedIn,15587216,Pune,1 BHK Apartment,2026-06-09T14:01:42.682Z,,NEW
+Devendra Singh 178,lead178@example.com,+919930561285,YouTube,,Mumbai,2 BHK Apartment,2026-06-08T14:01:42.682Z,,NEW
+Devendra Singh 179,lead179@example.com,+919998867528,YouTube,15895555,Kolkata,4 BHK Apartment,2026-05-12T14:01:42.682Z,Please call me in the evening.,NEW
+Yash Wardhan 180,lead180@example.com,+919918340079,Referral,1169290,Gurugram,Plot of Land,2026-06-04T14:01:42.682Z,Is it close to IT parks?,QUALIFIED
+Rohan Das 181,lead181@example.com,+919991399887,Other,19155326,Hyderabad,1 BHK Apartment,2026-03-21T14:01:42.682Z,,NEW
+Jessica Taylor 182,lead182@example.com,+919991211398,Google,3879907,Pune,Plot of Land,2026-06-03T14:01:42.682Z,,QUALIFIED
+Vikram Joshi 183,lead183@example.com,+919959589833,Google,,Kolkata,4 BHK Apartment,2026-04-02T14:01:42.682Z,Is it close to IT parks?,QUALIFIED
+Ananya Iyer 184,lead184@example.com,+919972001247,Walk-in,7139740,Mumbai,Studio Apartment,2026-03-23T14:01:42.682Z,Looking for investment options with high ROI.,NEW
+Linda Miller 185,lead185@example.com,+919943781816,YouTube,,Ahmedabad,4 BHK Apartment,2026-04-09T14:01:42.682Z,,NEW
+Jessica Taylor 186,lead186@example.com,+919959225125,Walk-in,,Mumbai,3 BHK Apartment,2026-04-21T14:01:42.682Z,,NEW
+Rahul Nair 187,lead187@example.com,+919948849588,Other,2809033,Hyderabad,Studio Apartment,2026-04-24T14:01:42.682Z,Interested in amenities like swimming pool and gym.,NEW
+Emily Johnson 188,lead188@example.com,+919952939457,Walk-in,30448774,Pune,1 BHK Apartment,2026-04-27T14:01:42.682Z,Looking for investment options with high ROI.,CONTACTED
+Zoya Khan 189,lead189@example.com,+919946190623,YouTube,5002259,Bangalore,Studio Apartment,2026-03-18T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Neha Deshmukh 190,lead190@example.com,+919911183940,Google,2773415,Ahmedabad,Plot of Land,2026-04-04T14:01:42.682Z,Please call me in the evening.,NEW
+Linda Miller 191,lead191@example.com,+919961914534,Other,,Hyderabad,3 BHK Apartment,2026-06-05T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Neha Deshmukh 192,lead192@example.com,+919928713378,Unknown,9159672,Hyderabad,4 BHK Apartment,2026-03-22T14:01:42.682Z,Send project brochure and pricing details.,QUALIFIED
+Linda Miller 193,lead193@example.com,+919986984757,Facebook,1198483,Mumbai,Luxury Villa,2026-03-30T14:01:42.682Z,Send project brochure and pricing details.,NEW
+Sarah Davis 194,lead194@example.com,+919975729269,Walk-in,14660642,Noida,Luxury Villa,2026-05-28T14:01:42.682Z,,NEW
+Ishaan Gupta 195,lead195@example.com,+919990125272,Walk-in,12847837,Delhi,2 BHK Apartment,2026-06-06T14:01:42.682Z,Interested in a 2 BHK near metro station.,NEW
+Pooja Reddy 196,lead196@example.com,+919993662782,Referral,7760871,Noida,3 BHK Apartment,2026-04-28T14:01:42.682Z,,NEW
+Karan Johar 197,lead197@example.com,+919963870075,Instagram,,Mumbai,4 BHK Apartment,2026-03-22T14:01:42.682Z,Interested in a 2 BHK near metro station.,NEW
+Amit Verma 198,lead198@example.com,+919996025734,Google,39892314,Gurugram,3 BHK Apartment,2026-05-18T14:01:42.682Z,Looking for a ready-to-move-in villa.,NEW
+Devendra Singh 199,lead199@example.com,+919976568818,Other,10441527,Chennai,Row House,2026-05-09T14:01:42.682Z,Want to know about home loan options.,CONTACTED
+Siddharth Sen 200,lead200@example.com,+919947988777,Google,12038697,Gurugram,Penthouse,2026-04-16T14:01:42.682Z,Looking for investment options with high ROI.,NEW
